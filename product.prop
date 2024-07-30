@@ -32,3 +32,6 @@ persist.sys.fuse.passthrough.enable=true
 
 # RKPD
 remote_provisioning.hostname=remoteprovisioning.googleapis.com
+
+# zRAM
+ro.zram_backing_device_min_free_mb=1536
