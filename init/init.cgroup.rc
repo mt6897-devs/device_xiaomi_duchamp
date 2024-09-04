@@ -19,6 +19,9 @@ on init
     write /dev/cpuset/system-background/cpus 0-3
     write /dev/cpuset/top-app/cpus 0-7
 
+    # I/O scheduler
+    write /sys/block/sda/queue/scheduler mq-deadline
+
     # Set teo as cpu idle governor
     write /sys/devices/system/cpu/cpuidle/current_governor teo
 
