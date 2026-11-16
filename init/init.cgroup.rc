@@ -63,11 +63,6 @@ on post-fs-data
     write /sys/block/dm-5/queue/read_ahead_kb 2048
 
 on property:sys.boot_completed=1
-    # zram writeback
-    setprop persist.sys.zram_enabled 1
-    swapon_all /vendor/etc/fstab.enableswap
-    write /proc/sys/vm/swappiness 60
-
     write /proc/sys/kernel/sched_migration_cost_ns 200000
 
     # restore boot perf. tune
