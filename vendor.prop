@@ -302,6 +302,9 @@ vendor.usb.vid=0x2717
 # Wifi
 ro.vendor.wifi.sap.concurrent.iface=ap1
 ro.vendor.wifi.sap.interface=ap0
+wifi.direct.interface=p2p0
+wifi.interface=wlan0
+wifi.tethering.interface=ap0
 
 # zRAM writeback
 ro.zram.mark_idle_delay_mins=60
