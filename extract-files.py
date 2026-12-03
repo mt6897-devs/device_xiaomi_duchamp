@@ -68,6 +68,13 @@ blob_fixups: blob_fixups_user_type = {
     'vendor/lib64/hw/android.hardware.soundtrigger3-impl.so': blob_fixup()
         .replace_needed('libaudio_aidl_conversion_common_ndk.so', 'libaudio_aidl_conversion_common_ndk-v34.so'),
 
+    'vendor/lib64/hw/audio.bluetooth.mediatek.so': blob_fixup()
+        .replace_needed('libbluetooth_audio_session.so', 'libbluetooth_audio_session-v34.so')
+        .binary_regex_replace(b'BTAudiosuspend', b'A2dpSuspended\x00'),
+
+    'vendor/lib64/libbluetooth_audio_session-v34.so': blob_fixup()
+        .replace_needed('libbluetooth_audio_session_aidl.so', 'libbluetooth_audio_session_aidl-v34.so'),
+
     ('vendor/etc/init/hw/init.batterysecret.rc',
      'vendor/etc/init/hw/init.mi_thermald.rc'): blob_fixup()
         .regex_replace('.*seclabel.*\n', ''),

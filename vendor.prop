@@ -26,6 +26,7 @@ vendor.audiohal.telephonytx.type=2
 
 # Bluetooth
 ro.bluetooth.a2dp_offload.supported=true
+ro.hardware.audio.bluetooth=mediatek
 
 # Camera
 persist.vendor.camera3.pipeline.bufnum.base.imgo=6
