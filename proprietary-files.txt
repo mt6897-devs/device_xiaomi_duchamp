@@ -1545,6 +1545,7 @@ vendor/lib64/libmvpuop25_mtk_cv.so
 vendor/lib64/libmvpuop25_mtk_nn.so
 vendor/lib64/libmvpuop_mtk_cv.so
 vendor/lib64/libmvpuop_mtk_nn.so
+vendor/lib64/libnir_neon_driver_ndk.mtk.vndk.so;FIX_SONAME;MODULE_SUFFIX=-vendor
 vendor/lib64/libnpagent.so
 vendor/lib64/libtflite_mtk.so;MODULE_SUFFIX=-vendor
 vendor/lib64/libvpu.so
