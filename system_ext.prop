@@ -19,7 +19,7 @@ vendor.rild.libpath=mtk-ril.so
 # Media
 media.stagefright.thumbnail.prefer_hw_codecs=true
 
-# Verison
+# Version
 ro.mi.os.version.code=3
 ro.mi.os.version.incremental=OS3.0.10.0.WNLMIXM
 ro.miui.build.region=global
