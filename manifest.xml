@@ -168,6 +168,6 @@
     </hal>
     <hal format="aidl">
         <name>vendor.xiaomi.hardware.fx.tunnel</name>
-	<fqname>IMiFxTunnel/default</fqname>
+        <fqname>IMiFxTunnel/default</fqname>
     </hal>
 </manifest>
